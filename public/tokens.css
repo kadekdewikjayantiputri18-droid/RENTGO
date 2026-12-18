@@ -1,0 +1,16 @@
+/* Design tokens — samakan dengan Variables di Figma ("RentGo Tokens", koleksi color/*).
+   Ubah nilai di Figma, lalu salin ke sini agar website tetap sama dengan desain. */
+:root {
+  color-scheme: light;
+  --color-primary: #2f5bff;
+  --color-primary-soft: #e8edff;
+  --color-background: #f6f8fc;
+  --color-surface: #ffffff;
+  --color-text: #17233e;
+  --color-text-muted: #7a849a;
+  --color-border: #e8edf5;
+  --color-success: #12a14f;
+  --color-warning: #c27a00;
+  --color-danger: #d63c3c;
+  --color-white: #ffffff;
+}
